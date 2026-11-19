@@ -14,8 +14,8 @@ venv/
 *.db-*
 *.log
 *.zip
-outputs/DDSU666_ESP32S3_WiFi/
-outputs/ddsu666_web/data/
-work/rtu_test
+outputs/
+data/
+web/data/
 build/
 dist/
